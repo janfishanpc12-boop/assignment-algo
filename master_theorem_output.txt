@@ -1,0 +1,6 @@
+a = 3
+b = 2
+f(n) = n^1
+log_b(a) = 1.58
+Master theorem case: Case 1
+Final Time Complexity: Theta(n^1.58)
